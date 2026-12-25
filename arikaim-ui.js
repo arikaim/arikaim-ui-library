@@ -1,6 +1,6 @@
 /**
  *  Arikaim
- *  @copyright  Copyright (c) Konstantin Atanasov <info@arikaim.com>
+ *  @copyright  Copyright (c) Intersoft  Ltd <info@arikaim.com>
  *  @license    http://www.arikaim.com/license
  *  http://www.arikaim.com
 */
@@ -1149,7 +1149,7 @@ function Page() {
         if (isEmpty(elementId) == false) {
             element = '#' + elementId;
         }      
-        arikaim.component.load('semantic~message.error',function(result) { 
+        arikaim.component.load('system:admin.alert.error',function(result) { 
             $(element).html(result.html);            
         },null,message);
     };
